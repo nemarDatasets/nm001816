@@ -1,0 +1,68 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Jia, Wu Yi": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.57760/sciencedb.02167",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001816",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001816",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Reconstructing sources location of visual color cortex by the Task-irrelevant visual stimuli through machine learning decoding",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "171 MB (3 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv"
+  ],
+  "description": "A single-participant EEG recording of approximately 0.26 hours acquired in a study of visual color cortex responses to task-irrelevant visual stimuli. The dataset supports reconstruction of cortical source locations of color processing through machine learning decoding. It is a BIDS conversion of a publicly released Science Data Bank dataset, with event markers provided separately.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Visual Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D014793"
+    },
+    {
+      "term": "Color Perception",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D003118"
+    },
+    {
+      "term": "task-irrelevant stimuli"
+    },
+    {
+      "term": "machine learning decoding"
+    },
+    {
+      "term": "source reconstruction"
+    }
+  ],
+  "source_hash": "d791366652e5b7d7a70e9d7221cfc8909a60505090ff2898990e001fbfcb1770"
+}
