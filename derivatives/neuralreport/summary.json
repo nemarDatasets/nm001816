@@ -1,7 +1,7 @@
 {
   "qc_passed": true,
-  "generated_at": "2026-12-16T11:00:09+00:00",
-  "dataset_id": "scidb_02167.claim-dfv2-5",
+  "generated_at": "2026-12-17T15:02:23+00:00",
+  "dataset_id": "nm001816",
   "dataset_title": "Reconstructing sources location of visual color cortex by the Task-irrelevant visual stimuli through machine learning decoding",
   "modality": "eeg",
   "wrapper_class": "NemarBidsEeg",
@@ -205,7 +205,7 @@
       "study": "NemarBidsEeg",
       "task": "Other",
       "device": "EEG",
-      "report": "nemarbidseeg/nemarbidseeg_light_20261216T110004Z_validation.html",
+      "report": "nemarbidseeg/nemarbidseeg_light_20261217T150219Z_validation.html",
       "snapshot_key": "nemarbidseeg_light",
       "figures": {},
       "primary": null,
@@ -223,30 +223,30 @@
       ],
       "branches": [],
       "owned": {},
-      "cache_root": "67c6eb5073de2515",
+      "cache_root": "143662119b4278ed",
       "complete": true
     },
-    "generated_at": "2026-12-16T11:00:04+00:00",
-    "invocation_id": "71befbfc46dd49bd8ebfb5478beb6b4b",
+    "generated_at": "2026-12-17T15:02:19+00:00",
+    "invocation_id": "8f9c7de4ca2b469c9cd751be2230ef58",
     "effective_query": "subject_index < 3",
     "projection": null,
     "timings": {
       "schema": 0,
       "extractors": {},
       "sections": {
-        "verdict": 0.00016030669212341309,
-        "overview": 0.0005038231611251831,
-        "data_volume": 0.0012773126363754272,
-        "study_overview": 0.24531018733978271,
-        "sensor3d": 0.0001331716775894165,
-        "events": 0.0017369240522384644,
-        "evoked": 2.0116567611694336e-06,
-        "decoding": 9.834766387939453e-07,
-        "drop_grid": 9.5367431640625e-07,
-        "encoding": 1.0579824447631836e-06,
-        "connectivity": 1.0579824447631836e-06,
-        "config": 0.005621582269668579,
-        "runtime": 0.00010679662227630615
+        "verdict": 0.0001452416181564331,
+        "overview": 0.00046074390411376953,
+        "data_volume": 0.0012249201536178589,
+        "study_overview": 0.3739643096923828,
+        "sensor3d": 0.00013591349124908447,
+        "events": 0.0018308758735656738,
+        "evoked": 2.0712614059448242e-06,
+        "decoding": 1.1473894119262695e-06,
+        "drop_grid": 1.0579824447631836e-06,
+        "encoding": 8.940696716308594e-07,
+        "connectivity": 1.1771917343139648e-06,
+        "config": 0.004846036434173584,
+        "runtime": 0.00011317431926727295
       },
       "slurm_jobs": {},
       "slurm_queue": {},
@@ -254,7 +254,7 @@
       "extractor_prepare": {},
       "cluster": "auto",
       "mode": "cached",
-      "recorded_at": "2026-12-16T11:00:04+00:00",
+      "recorded_at": "2026-12-17T15:02:19+00:00",
       "context": {
         "study": "NemarBidsEeg",
         "task": null,
@@ -262,19 +262,19 @@
         "cluster": "auto",
         "analysis": "cdae9faa331f4af15da0ff50b943343f9f7714ae841aa309137813245dd8c59c"
       },
-      "total_s": 0.4352336525917053,
-      "accounted_s": 0.33147014677524567,
-      "overhead_s": 0.10376350581645966,
+      "total_s": 0.5628788322210312,
+      "accounted_s": 0.4596409350633621,
+      "overhead_s": 0.10323789715766907,
       "phases": {
-        "events loading (Study.run)": 0.020457148551940918,
-        "events url map": 0.0018543601036071777,
-        "figures build": 0.0012874454259872437,
-        "verdict": 0.0001500248908996582,
-        "report + figures": 0.30772116780281067
+        "events loading (Study.run)": 0.01822999119758606,
+        "events url map": 0.0017438381910324097,
+        "figures build": 0.0013681352138519287,
+        "verdict": 0.0001655668020248413,
+        "report + figures": 0.4381334036588669
       },
       "steps": {}
     },
-    "single_file_report": "nemarbidseeg/nemarbidseeg_light_20261216T110004Z_validation.single.html"
+    "single_file_report": "nemarbidseeg/nemarbidseeg_light_20261217T150219Z_validation.single.html"
   },
   "failures": []
 }
