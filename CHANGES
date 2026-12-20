@@ -1,2 +1,7 @@
-1.0.0 2026-12-17
+1.0.1	2026-12-20
+  - README.md expanded from a stub: recording details, acquisition and reference from the sidecars, source and paper citation, ethics statement, and a directory layout that matches the files in this deposit.
+  - README.md corrected: the upstream evt.bdf is not bundled in this deposit, so the claim that it holds event markers was removed and no events.tsv files are present.
+  - dataset_description.json: ReferencesAndLinks now lists the source dataset DOI and the Heliyon paper DOI; EthicsApprovals replaced with the approval sentence quoted verbatim from Wu et al. (2022); Version bumped to 1.0.1.
+  - LICENSE: official NEMAR CC-BY-4.0 license text added to match the License field.
+1.0.0	2026-12-17
   - NEMAR BIDS conversion of https://www.scidb.cn/detail?dataSetId=0f354a00c97a4d45bfb6ddf2afc9bbd9 (DOI 10.57760/sciencedb.02167): recordings converted without altering the signals.
