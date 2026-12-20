@@ -1,9 +1,35 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Reconstructing sources location of visual color cortex by the Task-irrelevant visual stimuli through machine learning decoding",
+  "description": "A single-participant EEG recording (BioSemi, 64 channels, 1000 Hz, about 15.5 minutes) acquired while task-irrelevant visual color stimuli were presented. The data support machine learning decoding to reconstruct the source locations of the visual color cortex. This BIDS version was converted from the Science Data Bank deposit without altering the signals. Event markers are not included.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Jia, Wu Yi": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "visual color cortex"
+    },
+    {
+      "term": "task-irrelevant stimuli"
+    },
+    {
+      "term": "machine learning decoding"
+    },
+    {
+      "term": "source localization"
+    },
+    {
+      "term": "Color Perception",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D003118"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.57760/sciencedb.02167",
@@ -19,16 +45,18 @@
       "identifier": "https://nemar.org/dataset/nm001816",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1016/j.heliyon.2022.e12287",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Reconstructing sources location of visual color cortex by the Task-irrelevant visual stimuli through machine learning decoding",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "171 MB (3 files)"
   ],
@@ -37,32 +65,9 @@
     ".html",
     ".json",
     ".md",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "description": "A single-participant EEG recording of approximately 0.26 hours acquired in a study of visual color cortex responses to task-irrelevant visual stimuli. The dataset supports reconstruction of cortical source locations of color processing through machine learning decoding. It is a BIDS conversion of a publicly released Science Data Bank dataset, with event markers provided separately.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "Visual Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D014793"
-    },
-    {
-      "term": "Color Perception",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D003118"
-    },
-    {
-      "term": "task-irrelevant stimuli"
-    },
-    {
-      "term": "machine learning decoding"
-    },
-    {
-      "term": "source reconstruction"
-    }
-  ],
-  "source_hash": "d791366652e5b7d7a70e9d7221cfc8909a60505090ff2898990e001fbfcb1770"
+  "methods_description": "Continuous EEG was recorded with a BioSemi system at 1000 Hz, with 63 EEG channels and 1 ECG channel, for 931.999 s. The signals are the raw recording converted from the upstream BDF file. Reference, power-line frequency and filter settings are not specified, and the event-marker file is not included.",
+  "source_hash": "f352ef52245537e9cf69165b51d0f7554f5bdfa9ed0e300b65d35a0b3a8201fb"
 }
