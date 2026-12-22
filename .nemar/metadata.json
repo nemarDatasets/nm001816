@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Reconstructing sources location of visual color cortex by the Task-irrelevant visual stimuli through machine learning decoding",
-  "description": "A single-participant, 64-channel Biosemi EEG recording (63 EEG channels and 1 ECG channel, 1000 Hz, about 932 s) converted to BIDS from a Science Data Bank deposit. The recording was acquired during task-irrelevant visual color stimuli. It supports work on reconstructing the source locations of the visual color cortex through machine learning decoding. Event markers from the upstream record are not included.",
-  "methods_description": "Continuous EEG was recorded with a Biosemi system at 1000 Hz from 63 EEG channels and 1 ECG channel. The data are the raw upstream BDF recording, converted to BIDS without altering the signals. The sidecar specifies no reference, power-line frequency or software filters.",
+  "description": "A single-participant EEG recording (BioSemi BDF, 64 channels, 1000 Hz, about 15.5 minutes) collected while task-irrelevant visual color stimuli were presented. The data support a study that reconstructs the source locations of the visual color cortex using machine learning decoding. This BIDS version was converted from the Science Data Bank deposit without altering the signals; event markers from the upstream record are not included.",
+  "methods_description": "EEG was acquired with a Biosemi system at 1000 Hz, continuous recording, with 63 EEG channels and 1 ECG channel. Signals are the raw recording converted from the upstream BDF file. The sidecar specifies no reference, power-line frequency, or software filters.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -14,21 +14,25 @@
       "term": "EEG"
     },
     {
-      "term": "visual color cortex"
-    },
-    {
-      "term": "task-irrelevant stimuli"
-    },
-    {
-      "term": "machine learning decoding"
-    },
-    {
-      "term": "source reconstruction"
+      "term": "Visual Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D014793"
     },
     {
       "term": "Color Perception",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D003118"
+    },
+    {
+      "term": "Machine Learning",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000069550"
+    },
+    {
+      "term": "source reconstruction"
+    },
+    {
+      "term": "task-irrelevant stimuli"
     }
   ],
   "related_identifiers": [
@@ -69,5 +73,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "19631e64f9f7ea8c6b255037000571633dc490f21837a701f1471311a8949401"
+  "source_hash": "03810aada4ee5f2cfd762780e35cdd874a17eba447e27e33147942f85ee571de"
 }
