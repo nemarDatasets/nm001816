@@ -1,3 +1,5 @@
+1.0.2	2026-12-22
+  - Reconciled derivatives/neuralreport/report.html git-annex pointer to the stored S3 object; bumped Version to 1.0.2.
 1.0.1	2026-12-20
   - README.md expanded from a stub: recording details, acquisition and reference from the sidecars, source and paper citation, ethics statement, and a directory layout that matches the files in this deposit.
   - README.md corrected: the upstream evt.bdf is not bundled in this deposit, so the claim that it holds event markers was removed and no events.tsv files are present.
