@@ -2,7 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Reconstructing sources location of visual color cortex by the Task-irrelevant visual stimuli through machine learning decoding",
-  "description": "A single-participant EEG recording (BioSemi, 64 channels, 1000 Hz, about 15.5 minutes) acquired while task-irrelevant visual color stimuli were presented. The data support machine learning decoding to reconstruct the source locations of the visual color cortex. This BIDS version was converted from the Science Data Bank deposit without altering the signals. Event markers are not included.",
+  "description": "A single-participant, 64-channel Biosemi EEG recording (63 EEG channels and 1 ECG channel, 1000 Hz, about 932 s) converted to BIDS from a Science Data Bank deposit. The recording was acquired during task-irrelevant visual color stimuli. It supports work on reconstructing the source locations of the visual color cortex through machine learning decoding. Event markers from the upstream record are not included.",
+  "methods_description": "Continuous EEG was recorded with a Biosemi system at 1000 Hz from 63 EEG channels and 1 ECG channel. The data are the raw upstream BDF recording, converted to BIDS without altering the signals. The sidecar specifies no reference, power-line frequency or software filters.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -22,7 +23,7 @@
       "term": "machine learning decoding"
     },
     {
-      "term": "source localization"
+      "term": "source reconstruction"
     },
     {
       "term": "Color Perception",
@@ -68,6 +69,5 @@
     ".tsv",
     ".yml"
   ],
-  "methods_description": "Continuous EEG was recorded with a BioSemi system at 1000 Hz, with 63 EEG channels and 1 ECG channel, for 931.999 s. The signals are the raw recording converted from the upstream BDF file. Reference, power-line frequency and filter settings are not specified, and the event-marker file is not included.",
-  "source_hash": "f352ef52245537e9cf69165b51d0f7554f5bdfa9ed0e300b65d35a0b3a8201fb"
+  "source_hash": "19631e64f9f7ea8c6b255037000571633dc490f21837a701f1471311a8949401"
 }
