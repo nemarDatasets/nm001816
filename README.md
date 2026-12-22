@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001816-blue)](https://doi.org/10.82901/nemar.nm001816)
+
 # Reconstructing sources location of visual color cortex by the Task-irrelevant visual stimuli through machine learning decoding
 
 ## Overview
